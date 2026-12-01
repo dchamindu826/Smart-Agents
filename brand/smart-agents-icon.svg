@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+    <linearGradient id="pk" gradientUnits="userSpaceOnUse" x1="70" y1="460" x2="330" y2="70"><stop offset="0" stop-color="#ec2d7a"/><stop offset=".55" stop-color="#c2318f"/><stop offset="1" stop-color="#8e44a5"/></linearGradient>
+    <linearGradient id="arc" gradientUnits="userSpaceOnUse" x1="260" y1="60" x2="460" y2="380"><stop offset="0" stop-color="#ec2d7a"/><stop offset=".5" stop-color="#a23fa0"/><stop offset="1" stop-color="#4b3bd6"/></linearGradient>
+    <linearGradient id="bl" gradientUnits="userSpaceOnUse" x1="300" y1="180" x2="400" y2="440"><stop offset="0" stop-color="#00aeef"/><stop offset=".55" stop-color="#1b75bc"/><stop offset="1" stop-color="#2e3192"/></linearGradient>
+    <linearGradient id="sd" gradientUnits="userSpaceOnUse" x1="240" y1="250" x2="460" y2="420"><stop offset="0" stop-color="#d1307f"/><stop offset=".5" stop-color="#8e44a5"/><stop offset="1" stop-color="#4b5fd6"/></linearGradient>
+  </defs><rect x="16" y="16" width="480" height="480" rx="112" fill="#ffffff"/>
+<g transform="translate(38 40) scale(.83)">
+  
+  <!-- crescent -->
+  <path d="M262 58 C 372 62, 458 150, 458 258 C 458 304, 442 346, 416 380 C 432 340, 436 296, 426 252 C 406 160, 340 92, 262 58 Z" fill="url(#arc)"/>
+  <!-- lower swoosh -->
+  <path d="M70 250 C 72 350, 150 428, 252 440 C 300 446, 340 438, 372 422 C 330 430, 284 428, 240 414 C 150 386, 86 326, 70 250 Z" fill="url(#pk)"/>
+  <path d="M190 462 C 252 478, 320 468, 366 436 C 330 476, 254 490, 190 462 Z" fill="url(#pk)"/>
+  <!-- circuit tree -->
+  <g fill="none" stroke="url(#pk)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M228 404 L 228 108"/>
+    <path d="M228 316 L 168 256 L 168 206"/>
+    <path d="M228 346 L 150 286 L 112 286"/>
+    <path d="M228 270 L 186 228 L 186 160"/>
+    <path d="M228 376 L 158 336 L 120 336"/>
+    <path d="M228 218 L 266 180 L 266 128"/>
+    <!-- data trace into the lead agent's antenna -->
+    <path d="M228 246 L 274 200 L 318 200" stroke="url(#bl)"/>
+  </g>
+  <g fill="#fff" stroke="url(#pk)" stroke-width="11">
+    <circle cx="228" cy="92" r="15"/><circle cx="168" cy="190" r="15"/><circle cx="96" cy="286" r="15"/>
+    <circle cx="186" cy="144" r="15"/><circle cx="104" cy="336" r="15"/><circle cx="266" cy="112" r="15"/>
+  </g>
+  <!-- side agents -->
+  <g fill="url(#sd)">
+    <rect x="252" y="292" width="64" height="52" rx="19"/>
+    <path d="M244 410 C 244 374, 260 356, 284 356 C 300 356, 310 362, 316 370 L 316 410 Z"/>
+    <rect x="398" y="292" width="64" height="52" rx="19"/>
+    <path d="M396 370 C 402 362, 412 356, 428 356 C 452 356, 468 374, 468 410 L 396 410 Z"/>
+  </g>
+  <g stroke="url(#sd)" stroke-width="7" stroke-linecap="round"><path d="M284 292 v-16"/><path d="M430 292 v-16"/></g>
+  <circle cx="284" cy="270" r="7" fill="url(#sd)"/><circle cx="430" cy="270" r="7" fill="url(#sd)"/>
+  <g fill="#fff"><rect x="263" y="306" width="42" height="21" rx="10.5"/><rect x="409" y="306" width="42" height="21" rx="10.5"/></g>
+  <g fill="#8e44a5"><circle cx="276" cy="316.5" r="5"/><circle cx="292" cy="316.5" r="5"/><circle cx="422" cy="316.5" r="5"/><circle cx="438" cy="316.5" r="5"/></g>
+  <!-- lead agent -->
+  <path d="M357 238 v-24" stroke="url(#bl)" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="335" cy="200" r="0"/>
+  <circle cx="357" cy="200" r="0"/>
+  <path d="M318 200 L 343 200" stroke="url(#bl)" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="357" cy="200" r="14" fill="#fff" stroke="url(#bl)" stroke-width="10"/>
+  <rect x="306" y="238" width="102" height="82" rx="30" fill="url(#bl)"/>
+  <rect x="323" y="259" width="68" height="34" rx="17" fill="#fff"/>
+  <circle cx="344" cy="276" r="7.5" fill="#1b75bc"/><circle cx="370" cy="276" r="7.5" fill="#1b75bc"/>
+  <path d="M310 416 L 310 384 C 310 352, 330 332, 357 332 C 384 332, 404 352, 404 384 L 404 416 C 376 424, 338 424, 310 416 Z" fill="url(#bl)"/>
+
+</g></svg>

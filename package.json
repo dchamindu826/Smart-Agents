@@ -1,0 +1,80 @@
+{
+  "name": "smart-agents",
+  "productName": "Smart Agents",
+  "version": "1.2.0",
+  "description": "Smart Agents - your AI workforce. A LUMI AI Solutions product.",
+  "author": "LUMI AI Solutions",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k \"vite\" \"npm:dev:electron\"",
+    "dev:electron": "npm run build:electron && wait-on tcp:5173 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .",
+    "build:electron": "esbuild electron/main.ts electron/preload.ts --bundle --platform=node --format=cjs --external:electron --external:ffmpeg-static --outdir=dist-electron --target=node20",
+    "build": "tsc --noEmit && vite build && npm run build:electron",
+    "start": "electron .",
+    "preview:web": "vite",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "dist:mac": "npm run build && electron-builder --mac dmg"
+  },
+  "build": {
+    "appId": "lk.lumi.smartagents",
+    "productName": "Smart Agents",
+    "files": [
+      "dist/**",
+      "dist-electron/**",
+      "assets/**",
+      "electron/kit/**"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": "nsis"
+    },
+    "mac": {
+      "icon": "build/icon.png",
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "target": "AppImage"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "Smart Agents"
+    },
+    "asarUnpack": [
+      "electron/kit/**",
+      "node_modules/ffmpeg-static/**"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "cross-env": "^10.1.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.85.0",
+    "playwright-core": "^1.65.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "wait-on": "^9.5.1"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lumi-ai/smart-agents"
+  }
+}
